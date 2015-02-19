@@ -1,1 +1,2 @@
-[gulp.js公式](http://gulpjs.com/)
+- [gulp.js公式](http://gulpjs.com/)
+- [Getting Started](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
